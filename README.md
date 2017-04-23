@@ -1,4 +1,4 @@
-# react-d3-network
+# react-d3-network &middot; [![Build Status](https://travis-ci.com/happydream999/react-d3-network.svg?token=fb6uSENok5Y3gSSi5yjE&branch=master)](https://travis-ci.com/happydream999/react-d3-network)
 Interactive and configurable graphs with react and d3 effortlessly.
 
 ## Playground
