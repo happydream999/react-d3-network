@@ -22,6 +22,8 @@ The code for the live example (<https://happydream999.github.io/react-d3-network
 can be consulted here <https://github.com/happydream999/react-d3-network/blob/master/sandbox/Sandbox.js>
 
 ```javascript
+import { Graph } from 'react-d3-network';
+
 // Graph payload (with minimalist structure)
 const data = {
     nodes: [
