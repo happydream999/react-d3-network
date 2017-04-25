@@ -1,14 +1,14 @@
 # react-d3-network &middot; [![Build Status](https://travis-ci.com/happydream999/react-d3-network.svg?token=fb6uSENok5Y3gSSi5yjE&branch=master)](https://travis-ci.com/happydream999/react-d3-network)
 Interactive and configurable graphs with react and d3 effortlessly.
 
-![react-d3-network gif sample][https://github.com/happydream999/react-d3-network/tree/master/sandbox/rd3g.gif]
+![react-d3-network gif sample](https://github.com/happydream999/react-d3-network/blob/master/sandbox/rd3g.gif?raw=true)
 
 ## Playground
 Here a live playground (https://happydream999.github.io/react-d3-network/sandbox/index.html) page where you can interactively config your own graph,
 and generate a ready to use configuration! :sunglasses:
 
 ## Documentation
-Full documentation [here](https://github.com/happydream999/docs/index.html).
+Full documentation [here](https://happydream999.github.io/react-d3-network/docs/index.html).
 
 ## Compatibility
 - Node version **>=6.9.5**
