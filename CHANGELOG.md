@@ -1,5 +1,19 @@
 # Change Log
 
+## [0.1.0](https://github.com/happydream999/react-d3-network/tree/0.1.0) (2017-08-05)
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.0.2...0.1.0)
+
+**Implemented enhancements:**
+
+- Adding nodes? [\#7](https://github.com/happydream999/react-d3-network/issues/7)
+
+**Merged pull requests:**
+
+- Refactor/sandbox improvements [\#12](https://github.com/happydream999/react-d3-network/pull/12) ([happydream999](https://github.com/happydream999))
+- Fix/default node symbol [\#11](https://github.com/happydream999/react-d3-network/pull/11) ([happydream999](https://github.com/happydream999))
+- Fix/not call graph configs inside component did update [\#10](https://github.com/happydream999/react-d3-network/pull/10) ([happydream999](https://github.com/happydream999))
+- Refactor/update graph data [\#9](https://github.com/happydream999/react-d3-network/pull/9) ([happydream999](https://github.com/happydream999))
+
 ## [0.0.2](https://github.com/happydream999/react-d3-network/tree/0.0.2) (2017-04-25)
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.0.1...0.0.2)
 
