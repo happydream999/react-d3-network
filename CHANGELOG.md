@@ -1,5 +1,14 @@
 # Change Log
 
+## [0.2.0](https://github.com/happydream999/react-d3-network/tree/0.2.0) (2017-09-16)
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.1.0...0.2.0)
+
+**Merged pull requests:**
+
+- Refactor/d3 tree shaking [\#16](https://github.com/happydream999/react-d3-network/pull/16) ([happydream999](https://github.com/happydream999))
+- Generate bundle stats with webpack visualizer [\#15](https://github.com/happydream999/react-d3-network/pull/15) ([happydream999](https://github.com/happydream999))
+- Feature/pan and zoom [\#14](https://github.com/happydream999/react-d3-network/pull/14) ([happydream999](https://github.com/happydream999))
+
 ## [0.1.0](https://github.com/happydream999/react-d3-network/tree/0.1.0) (2017-08-05)
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.0.2...0.1.0)
 
