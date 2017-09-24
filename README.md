@@ -4,16 +4,15 @@ Interactive and configurable graphs with react and d3 effortlessly.
 ![react-d3-network gif sample](https://github.com/happydream999/react-d3-network/blob/master/sandbox/rd3g.gif?raw=true)
 
 ## Playground
-Here a live playground (https://happydream999.github.io/react-d3-network/sandbox/index.html) page where you can interactively config your own graph,
-and generate a ready to use configuration! :sunglasses:
+Here a live playground (https://happydream999.github.io/react-d3-network/sandbox/index.html) page where you can interactively config your own graph, and generate a ready to use configuration! :sunglasses:
 
 ## Documentation
 Full documentation [here](https://happydream999.github.io/react-d3-network/docs/index.html).
 
 ## Compatibility
-- Node version **>=6.9.5**
-- React version **15.5.0**
-- d3 version **4.7.4**
+- Node version **6.9.x**
+- React version **15.6.x**
+- d3 version **4.10.x**
 
 ## Install
 ```bash
