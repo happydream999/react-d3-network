@@ -1,5 +1,6 @@
-# react-d3-network &middot; [![Build Status](https://travis-ci.com/happydream999/react-d3-network.svg?token=fb6uSENok5Y3gSSi5yjE&branch=master)](https://travis-ci.com/happydream999/react-d3-network)
-Interactive and configurable graphs with react and d3 effortlessly.
+# react-d3-network &middot; [![Build Status](https://travis-ci.com/happydream999/react-d3-network.svg?token=fb6uSENok5Y3gSSi5yjE&branch=master)](https://travis-ci.com/happydream999/react-d3-network) [![npm version](https://img.shields.io/badge/npm-v0.2.1-blue.svg)](https://www.npmjs.com/package/react-d3-network) [![npm stats](https://img.shields.io/badge/downloads->600-brightgreen.svg)](https://npm-stat.com/) [![probot enabled](https://img.shields.io/badge/probot:stale-enabled-yellow.svg)](https://probot.github.io/)
+
+### *Interactive and configurable graphs with react and d3 effortlessly*
 
 ![react-d3-network gif sample](https://github.com/happydream999/react-d3-network/blob/master/sandbox/rd3g.gif?raw=true)
 
@@ -11,10 +12,13 @@ Full documentation [here](https://happydream999.github.io/react-d3-network/docs/
 
 ## Compatibility
 - Node version **6.9.x**
-- React version **15.6.x**
-- d3 version **4.10.x**
+- React version **15.6.1**
+- d3 version **4.10.2**
 
 ## Install
+[![https://nodei.co/npm/YOUR-MODULE-NAME.png?downloads=true&downloadRank=true&stars=true](https://nodei.co/npm/react-d3-network.png?downloads=true&downloadRank=true&stars=true)](https://www.npmjs.com/package/react-d3-network)
+
+
 ```bash
 npm install react-d3-network // using npm
 yarn add react-d3-network // using yarn
