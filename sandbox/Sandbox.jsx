@@ -218,7 +218,7 @@ export default class Sandbox extends React.Component {
                 </div>
                 <div className='container__form'>
                     <h4>
-                        <a href="https://github.com/happydream999/react-d3-network" target="_blank">react-d3-network</a>
+                        <a href="https://github.com/happydream999/react-d3-network" target="_blank">react-d3-network v0.2.1</a>
                     </h4>
                     <h4>
                         <a href="https://happydream999.github.io/react-d3-network/docs/index.html" target="_blank">docs</a>
