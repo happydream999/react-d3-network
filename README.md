@@ -1,4 +1,4 @@
-# react-d3-network &middot; [![Build Status](https://travis-ci.com/happydream999/react-d3-network.svg?token=fb6uSENok5Y3gSSi5yjE&branch=master)](https://travis-ci.com/happydream999/react-d3-network) [![npm version](https://img.shields.io/badge/npm-v0.2.1-blue.svg)](https://www.npmjs.com/package/react-d3-network) [![npm stats](https://img.shields.io/badge/downloads->600-brightgreen.svg)](https://npm-stat.com/) [![probot enabled](https://img.shields.io/badge/probot:stale-enabled-yellow.svg)](https://probot.github.io/)
+# react-d3-network &middot; [![Build Status](https://travis-ci.org/happydream999/react-d3-network.svg?branch=master)](https://travis-ci.org/happydream999/react-d3-network) [![npm version](https://img.shields.io/badge/npm-v0.2.1-blue.svg)](https://www.npmjs.com/package/react-d3-network) [![npm stats](https://img.shields.io/badge/downloads->600-brightgreen.svg)](https://npm-stat.com/) [![probot enabled](https://img.shields.io/badge/probot:stale-enabled-yellow.svg)](https://probot.github.io/)
 [:book:](https://happydream999.github.io/react-d3-network/docs/index.html)
 
 ### *Interactive and configurable graphs with react and d3 effortlessly*
