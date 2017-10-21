@@ -1,5 +1,20 @@
 # Change Log
 
+## [0.3.0](https://github.com/happydream999/react-d3-network/tree/0.3.0) (2017-10-21)
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.2.1...0.3.0)
+
+**Implemented enhancements and Fixed bugs:**
+
+- Squeezing if "staticGraph": true [\#24](https://github.com/happydream999/react-d3-network/issues/24), props to [scoutrul](https://github.com/scoutrul) for reporting this issue.
+
+**Merged pull requests:**
+
+- Fix/set initial static graph [\#26](https://github.com/happydream999/react-d3-network/pull/26) ([happydream999](https://github.com/happydream999))
+- Refactor/general improvements [\#22](https://github.com/happydream999/react-d3-network/pull/22) ([happydream999](https://github.com/happydream999))
+- Fix typo node.stype -\> node.symbolType [\#21](https://github.com/happydream999/react-d3-network/pull/21) ([happydream999](https://github.com/happydream999))
+- Bump several dependencies to latest. New yarn.lock [\#20](https://github.com/happydream999/react-d3-network/pull/20) ([happydream999](https://github.com/happydream999))
+- Refactor/documentation revisited [\#19](https://github.com/happydream999/react-d3-network/pull/19) ([happydream999](https://github.com/happydream999))
+
 ## [0.2.1](https://github.com/happydream999/react-d3-network/tree/0.2.1) (2017-09-17)
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.2.0...0.2.1)
 
