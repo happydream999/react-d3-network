@@ -3,7 +3,7 @@
 
 ### *Interactive and configurable graphs with react and d3 effortlessly*
 
-![react-d3-network gif sample](https://github.com/happydream999/react-d3-network/blob/master/sandbox/rd3g.gif?raw=true)
+[![react-d3-network gif sample](https://github.com/happydream999/react-d3-network/blob/master/sandbox/rd3g.gif?raw=true)](https://happydream999.github.io/react-d3-network/sandbox/index.html)
 
 ## Playground
 [Here a live playground](https://happydream999.github.io/react-d3-network/sandbox/index.html) page where you can interactively config your own graph, and generate a ready to use configuration! :sunglasses:
