@@ -1,5 +1,19 @@
 # Change Log
 
+## [0.4.0](https://github.com/happydream999/react-d3-network/tree/0.4.0) (2017-11-11)
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.3.0...0.4.0)
+
+**Implemented enhancements:**
+
+- Node version [\#29](https://github.com/happydream999/react-d3-network/issues/29)
+
+**Merged pull requests:**
+
+- Refactor/improve code structure [\#35](https://github.com/happydream999/react-d3-network/pull/35) ([happydream999](https://github.com/happydream999))
+- Feature/highlight nodes degree [\#34](https://github.com/happydream999/react-d3-network/pull/34) ([happydream999](https://github.com/happydream999))
+- Update node engine version in package.json [\#32](https://github.com/happydream999/react-d3-network/pull/32) ([happydream999](https://github.com/happydream999))
+- Feature/sandbox improvements [\#27](https://github.com/happydream999/react-d3-network/pull/27) ([happydream999](https://github.com/happydream999))
+
 ## [0.3.0](https://github.com/happydream999/react-d3-network/tree/0.3.0) (2017-10-21)
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.2.1...0.3.0)
 
