@@ -1,4 +1,22 @@
 # Change Log
+## [1.0.0](https://github.com/happydream999/react-d3-network/tree/1.0.0) (2017-12-02)
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.4.0...1.0.0)
+
+**Closed issues:**
+
+- How can I get onMouseOverLink event? [\#25](https://github.com/happydream999/react-d3-network/issues/25)
+
+**Fixed bugs:**
+
+- Click one node but another one moves [\#41](https://github.com/happydream999/react-d3-network/issues/41)
+
+**Merged pull requests:**
+
+- Fix/tests coverage [\#44](https://github.com/happydream999/react-d3-network/pull/44) ([happydream999](https://github.com/happydream999))
+- Fix/on drag node handler [\#42](https://github.com/happydream999/react-d3-network/pull/42) ([happydream999](https://github.com/happydream999))
+- Feature/on mouse over and out link [\#40](https://github.com/happydream999/react-d3-network/pull/40) ([happydream999](https://github.com/happydream999))
+- Set proper defaults for Graph component config [\#39](https://github.com/happydream999/react-d3-network/pull/39) ([happydream999](https://github.com/happydream999))
+- Fix semantics mouse over methods in Graph component [\#38](https://github.com/happydream999/react-d3-network/pull/38) ([happydream999](https://github.com/happydream999))
 
 ## [0.4.0](https://github.com/happydream999/react-d3-network/tree/0.4.0) (2017-11-11)
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.3.0...0.4.0)
@@ -17,9 +35,13 @@
 ## [0.3.0](https://github.com/happydream999/react-d3-network/tree/0.3.0) (2017-10-21)
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.2.1...0.3.0)
 
-**Implemented enhancements and Fixed bugs:**
+**Implemented enhancements:**
 
-- Squeezing if "staticGraph": true [\#24](https://github.com/happydream999/react-d3-network/issues/24), props to [scoutrul](https://github.com/scoutrul) for reporting this issue.
+- Squeezing if "staticGraph": true [\#24](https://github.com/happydream999/react-d3-network/issues/24)
+
+**Fixed bugs:**
+
+- Squeezing if "staticGraph": true [\#24](https://github.com/happydream999/react-d3-network/issues/24)
 
 **Merged pull requests:**
 
