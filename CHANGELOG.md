@@ -1,14 +1,25 @@
 # Change Log
+
+## [1.0.1](https://github.com/happydream999/react-d3-network/tree/1.0.1) (2018-02-18)
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/1.0.0...1.0.1)
+
+**Fixed bugs:**
+
+- Click one node but another one moves [\#41](https://github.com/happydream999/react-d3-network/issues/41)
+
+**Merged pull requests:**
+
+- Fix/data updates static updates [\#52](https://github.com/happydream999/react-d3-network/pull/52) ([happydream999](https://github.com/happydream999))
+- Feature/e2e testing [\#50](https://github.com/happydream999/react-d3-network/pull/50) ([happydream999](https://github.com/happydream999))
+- Refactor/separation of concerns render + logic [\#49](https://github.com/happydream999/react-d3-network/pull/49) ([happydream999](https://github.com/happydream999))
+- Fix/install [\#45](https://github.com/happydream999/react-d3-network/pull/45) ([happydream999](https://github.com/happydream999))
+
 ## [1.0.0](https://github.com/happydream999/react-d3-network/tree/1.0.0) (2017-12-02)
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/0.4.0...1.0.0)
 
 **Closed issues:**
 
 - How can I get onMouseOverLink event? [\#25](https://github.com/happydream999/react-d3-network/issues/25)
-
-**Fixed bugs:**
-
-- Click one node but another one moves [\#41](https://github.com/happydream999/react-d3-network/issues/41)
 
 **Merged pull requests:**
 
