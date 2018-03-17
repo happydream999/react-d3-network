@@ -29,7 +29,7 @@ yarn add react-d3-network // using yarn
 ## Usage sample
 
 Graph component is the main component for react-d3-network components, its interface allows its user to build the graph once the user provides the data, configuration (optional) and callback interactions (also optional).
-The code for the [live example](https://happydream999.github.io/react-d3-network/sandbox/index.html) can be consulted [here](https://github.com/happydream999/react-d3-network/blob/master/sandbox/Sandbox.jsxx).
+The code for the [live example](https://happydream999.github.io/react-d3-network/sandbox/index.html) can be consulted [here](https://github.com/happydream999/react-d3-network/blob/master/sandbox/Sandbox.jsx).
 
 ```javascript
 import { Graph } from 'react-d3-network';
