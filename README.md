@@ -1,7 +1,10 @@
 # react-d3-network &middot; [![Build Status](https://travis-ci.org/happydream999/react-d3-network.svg?branch=master&style=flat-square)](https://travis-ci.org/happydream999/react-d3-network)
 
-[![npm version](https://img.shields.io/badge/npm-v1.2.1-blue.svg?longCache=true&style=flat-square)](https://www.npmjs.com/package/react-d3-network) [![npm stats](https://img.shields.io/badge/downloads-3k-brightgreen.svg?longCache=true&style=flat-square)](https://npm-stat.com/charts.html?package=react-d3-network&from=2017-04-25) [![probot enabled](https://img.shields.io/badge/probot:stale-enabled-yellow.svg?longCache=true&style=flat-square)](https://probot.github.io/) [![trello](https://img.shields.io/badge/trello-board-blue.svg?longCache=true&style=flat-square)](https://trello.com/b/KrnmFXha/react-d3-network)
+[![npm version](https://img.shields.io/npm/v/react-d3-network.svg?style=flat-square)](https://www.npmjs.com/package/react-d3-network) [![probot enabled](https://img.shields.io/badge/probot:stale-enabled-yellow.svg?longCache=true&style=flat-square)](https://probot.github.io/) [![trello](https://img.shields.io/badge/trello-board-blue.svg?longCache=true&style=flat-square)](https://trello.com/b/KrnmFXha/react-d3-network)
 [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
+
+![npm](https://img.shields.io/npm/dw/react-d3-network.svg?style=flat-square)
+![npm](https://img.shields.io/npm/dt/react-d3-network.svg?style=flat-square)
 
 :book: [1.2.1](https://happydream999.github.io/react-d3-network/docs/index.html)
 
