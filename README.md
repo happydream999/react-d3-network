@@ -6,7 +6,7 @@
 [![npm](https://img.shields.io/npm/dw/react-d3-network.svg?style=flat-square)](https://www.npmjs.com/package/react-d3-network)
 [![npm](https://img.shields.io/npm/dt/react-d3-network.svg?style=flat-square)](https://www.npmjs.com/package/react-d3-network)
 
-:book: [1.2.1](https://happydream999.github.io/react-d3-network/docs/index.html)
+:book: [1.2.2](https://happydream999.github.io/react-d3-network/docs/index.html)
 
 ### _Interactive and configurable graphs with react and d3 effortlessly_
 
