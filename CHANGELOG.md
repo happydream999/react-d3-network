@@ -1,5 +1,29 @@
 # Change Log
 
+## [2.0.0-rc0](https://github.com/happydream999/react-d3-network/tree/2.0.0-rc0)
+
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/1.3.0...2.0.0-rc0)
+
+**Implemented enhancements:**
+
+*   Directional links are placed on top of each other [\#89](https://github.com/happydream999/react-d3-network/issues/89)
+
+**Fixed bugs:**
+
+*   Error re-rendering Graph when no `config` prop is set [\#81](https://github.com/happydream999/react-d3-network/issues/81)
+
+**Merged pull requests:**
+
+*   Configurable graph force strength and link length [\#104](https://github.com/happydream999/react-d3-network/pull/104) ([LonelyPrincess](https://github.com/LonelyPrincess))
+*   Fix alert message of onClickNode function in README [\#100](https://github.com/happydream999/react-d3-network/pull/100) ([LucienBouletRoblin](https://github.com/LucienBouletRoblin))
+*   Fix/dependencies update [\#95](https://github.com/happydream999/react-d3-network/pull/95) ([happydream999](https://github.com/happydream999))
+*   Feature/bump dependencies [\#92](https://github.com/happydream999/react-d3-network/pull/92) ([happydream999](https://github.com/happydream999))
+*   Feature/bend links [\#91](https://github.com/happydream999/react-d3-network/pull/91) ([happydream999](https://github.com/happydream999))
+*   Small improvement in utils/pick [\#87](https://github.com/happydream999/react-d3-network/pull/87) ([happydream999](https://github.com/happydream999))
+*   fix: Graph fails to render without config prop [\#84](https://github.com/happydream999/react-d3-network/pull/84) ([LonelyPrincess](https://github.com/LonelyPrincess))
+*   Node Collapse [\#83](https://github.com/happydream999/react-d3-network/pull/83) ([svipatov](https://github.com/svipatov))
+*   Added overflow:hidden to container graph area [\#82](https://github.com/happydream999/react-d3-network/pull/82) ([svipatov](https://github.com/svipatov))
+
 ## [1.3.0](https://github.com/happydream999/react-d3-network/tree/1.3.0) (2018-06-25)
 
 **NOTE**: This release contains only PR [\#79](https://github.com/happydream999/react-d3-network/pull/79) cherry picked from master.
