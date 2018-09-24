@@ -113,6 +113,7 @@
  *   - 'wye'
  *
  * **[note]** react-d3-network will map this values to [d3 symbols](https://github.com/d3/d3-shape#symbols)
+ * @param {Function} [node.viewGenerator=undefined] - 🔍🔍🔍 function that receives a node and returns a JSX view.
  * <br/>
  * @param {Object} link link object is explained in the next section. ⬇️
  * <h2 id="config-link"><a href="#config-link">#</a> Link level configurations</h2>
