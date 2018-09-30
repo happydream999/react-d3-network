@@ -1,5 +1,22 @@
 # Change Log
 
+## [2.0.0-rc1](https://github.com/happydream999/react-d3-network/tree/2.0.0-rc1)
+
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/2.0.0-rc0...2.0.0-rc1)
+
+**Closed issues:**
+
+*   i want to customise node. is it possible ? [\#90](https://github.com/happydream999/react-d3-network/issues/90)
+
+**Merged pull requests:**
+
+*   Remove snapshoot structures for nodes and links [\#118](https://github.com/happydream999/react-d3-network/pull/118) ([happydream999](https://github.com/happydream999))
+*   Fix/Check for d3 config is updated [\#117](https://github.com/happydream999/react-d3-network/pull/117) ([happydream999](https://github.com/happydream999))
+*   Feature/documentation overall improvements [\#116](https://github.com/happydream999/react-d3-network/pull/116) ([happydream999](https://github.com/happydream999))
+*   Fix/defensive code for curve types [\#115](https://github.com/happydream999/react-d3-network/pull/115) ([happydream999](https://github.com/happydream999))
+*   Fix/graph unnecessary calls to graph forces config [\#114](https://github.com/happydream999/react-d3-network/pull/114) ([happydream999](https://github.com/happydream999))
+*   Customize nodes with JSX views [\#103](https://github.com/happydream999/react-d3-network/pull/103) ([LonelyPrincess](https://github.com/LonelyPrincess))
+
 ## [2.0.0-rc0](https://github.com/happydream999/react-d3-network/tree/2.0.0-rc0)
 
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/1.3.0...2.0.0-rc0)
