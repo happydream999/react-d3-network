@@ -33,7 +33,6 @@ Full documentation [here](https://happydream999.github.io/react-d3-network/docs/
 
 ```bash
 npm install react-d3-network // using npm
-yarn add react-d3-network // using yarn
 ```
 
 ## Usage sample
