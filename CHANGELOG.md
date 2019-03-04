@@ -1,42 +1,73 @@
 # Change Log
 
+## [2.0.0](https://github.com/happydream999/react-d3-network/tree/2.0.0)
+
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/2.0.0-rc2...2.0.0)
+
+**Fixed bugs:**
+
+-   Link Colors not used when adding to graph [\#169](https://github.com/happydream999/react-d3-network/issues/169)
+-   Node id 0 not set properly [\#160](https://github.com/happydream999/react-d3-network/issues/160)
+-   Nodes added or deleted from a graph with nodes in fixed positions will cause issues [\#151](https://github.com/happydream999/react-d3-network/issues/151)
+-   Collapsible config option can cause orphaned nodes to not be displayed [\#129](https://github.com/happydream999/react-d3-network/issues/129)
+
+**Closed issues:**
+
+-   Reverse the direction of arrows for "directed" property [\#153](https://github.com/happydream999/react-d3-network/issues/153)
+-   viewGenerator key being dropped in config merge [\#142](https://github.com/happydream999/react-d3-network/issues/142)
+-   Links labeling [\#47](https://github.com/happydream999/react-d3-network/issues/47)
+
+**Merged pull requests:**
+
+-   Refactor/run lint on sandbox [\#179](https://github.com/happydream999/react-d3-network/pull/179) ([happydream999](https://github.com/happydream999))
+-   Feature/labels on links [\#178](https://github.com/happydream999/react-d3-network/pull/178) ([happydream999](https://github.com/happydream999))
+-   fix: Add link with custom color in existing graph [\#170](https://github.com/happydream999/react-d3-network/pull/170) ([LonelyPrincess](https://github.com/LonelyPrincess))
+-   More granular resolution of node and link parameters [\#166](https://github.com/happydream999/react-d3-network/pull/166) ([sauln](https://github.com/sauln))
+-   Fix/0 number id edge case [\#161](https://github.com/happydream999/react-d3-network/pull/161) ([happydream999](https://github.com/happydream999))
+-   Update webpack-dev-server and react-dom [\#159](https://github.com/happydream999/react-d3-network/pull/159) ([happydream999](https://github.com/happydream999))
+-   Refactor/split graph helper logic [\#158](https://github.com/happydream999/react-d3-network/pull/158) ([happydream999](https://github.com/happydream999))
+-   Refactor/tooling upgrade [\#157](https://github.com/happydream999/react-d3-network/pull/157) ([happydream999](https://github.com/happydream999))
+-   Feature/linting prettier improvements [\#156](https://github.com/happydream999/react-d3-network/pull/156) ([happydream999](https://github.com/happydream999))
+-   Simplified test folder file structure merging "component" and "snapshot" [\#155](https://github.com/happydream999/react-d3-network/pull/155) ([happydream999](https://github.com/happydream999))
+-   Fix/collapsible orphan nodes and last node [\#154](https://github.com/happydream999/react-d3-network/pull/154) ([happydream999](https://github.com/happydream999))
+
 ## [2.0.0-rc2](https://github.com/happydream999/react-d3-network/tree/2.0.0-rc2)
 
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/2.0.0-rc1...2.0.0-rc2)
 
 **Implemented enhancements:**
 
-*   Allow nodes to override strokeColor [\#122](https://github.com/happydream999/react-d3-network/issues/122)
+-   Allow nodes to override strokeColor [\#122](https://github.com/happydream999/react-d3-network/issues/122)
 
 **Fixed bugs:**
 
-*   Custom onNodeClick handler not triggering on collapsible nodes [\#136](https://github.com/happydream999/react-d3-network/issues/136)
-*   🐛 Global `viewGenerator` not been applied to the nodes [\#130](https://github.com/happydream999/react-d3-network/issues/130)
+-   Custom onNodeClick handler not triggering on collapsible nodes [\#136](https://github.com/happydream999/react-d3-network/issues/136)
+-   🐛 Global `viewGenerator` not been applied to the nodes [\#130](https://github.com/happydream999/react-d3-network/issues/130)
 
 **Closed issues:**
 
-*   graph constantly re-rendering even when app is idle? [\#145](https://github.com/happydream999/react-d3-network/issues/145)
-*   Allow users to pass in a function in node.labelProperty [\#133](https://github.com/happydream999/react-d3-network/issues/133)
-*   Drop yarn support for development \(stick to npm only\) [\#127](https://github.com/happydream999/react-d3-network/issues/127)
-*   Link mouse cursor property [\#119](https://github.com/happydream999/react-d3-network/issues/119)
-*   Center graph on a specific node [\#102](https://github.com/happydream999/react-d3-network/issues/102)
-*   Links with directional arrow [\#88](https://github.com/happydream999/react-d3-network/issues/88)
+-   graph constantly re-rendering even when app is idle? [\#145](https://github.com/happydream999/react-d3-network/issues/145)
+-   Allow users to pass in a function in node.labelProperty [\#133](https://github.com/happydream999/react-d3-network/issues/133)
+-   Drop yarn support for development \(stick to npm only\) [\#127](https://github.com/happydream999/react-d3-network/issues/127)
+-   Link mouse cursor property [\#119](https://github.com/happydream999/react-d3-network/issues/119)
+-   Center graph on a specific node [\#102](https://github.com/happydream999/react-d3-network/issues/102)
+-   Links with directional arrow [\#88](https://github.com/happydream999/react-d3-network/issues/88)
 
 **Merged pull requests:**
 
-*   Fix/right clicks [\#140](https://github.com/happydream999/react-d3-network/pull/140) ([happydream999](https://github.com/happydream999))
-*   Refactor/clean link component [\#139](https://github.com/happydream999/react-d3-network/pull/139) ([happydream999](https://github.com/happydream999))
-*   fix: Trigger custom click handler in collapsible nodes [\#137](https://github.com/happydream999/react-d3-network/pull/137) ([LonelyPrincess](https://github.com/LonelyPrincess))
-*   Add Support to pass a function to node.labelProperty [\#135](https://github.com/happydream999/react-d3-network/pull/135) ([dgautsch](https://github.com/dgautsch))
-*   Support Development on Windows Machines [\#134](https://github.com/happydream999/react-d3-network/pull/134) ([dgautsch](https://github.com/dgautsch))
-*   Feature/directional graph [\#132](https://github.com/happydream999/react-d3-network/pull/132) ([happydream999](https://github.com/happydream999))
-*   Global `viewGenerator` included in default config object [\#131](https://github.com/happydream999/react-d3-network/pull/131) ([LonelyPrincess](https://github.com/LonelyPrincess))
-*   Remove Yarn [\#128](https://github.com/happydream999/react-d3-network/pull/128) ([sasalx](https://github.com/sasalx))
-*   Feature/right clicking [\#124](https://github.com/happydream999/react-d3-network/pull/124) ([ghardin137](https://github.com/ghardin137))
-*   Allow nodes to override strokeColor [\#123](https://github.com/happydream999/react-d3-network/pull/123) ([Andras-Simon](https://github.com/Andras-Simon))
-*   fix: \#119 Add mouseCursor prop to \<Link\> [\#120](https://github.com/happydream999/react-d3-network/pull/120) ([kaungmyatlwin](https://github.com/kaungmyatlwin))
-*   Add onClick handler to the canvas, for use in eg. unselecting nodes [\#113](https://github.com/happydream999/react-d3-network/pull/113) ([smilykoch](https://github.com/smilykoch))
-*   Focus view on a node [\#107](https://github.com/happydream999/react-d3-network/pull/107) ([LonelyPrincess](https://github.com/LonelyPrincess))
+-   Fix/right clicks [\#140](https://github.com/happydream999/react-d3-network/pull/140) ([happydream999](https://github.com/happydream999))
+-   Refactor/clean link component [\#139](https://github.com/happydream999/react-d3-network/pull/139) ([happydream999](https://github.com/happydream999))
+-   fix: Trigger custom click handler in collapsible nodes [\#137](https://github.com/happydream999/react-d3-network/pull/137) ([LonelyPrincess](https://github.com/LonelyPrincess))
+-   Add Support to pass a function to node.labelProperty [\#135](https://github.com/happydream999/react-d3-network/pull/135) ([dgautsch](https://github.com/dgautsch))
+-   Support Development on Windows Machines [\#134](https://github.com/happydream999/react-d3-network/pull/134) ([dgautsch](https://github.com/dgautsch))
+-   Feature/directional graph [\#132](https://github.com/happydream999/react-d3-network/pull/132) ([happydream999](https://github.com/happydream999))
+-   Global `viewGenerator` included in default config object [\#131](https://github.com/happydream999/react-d3-network/pull/131) ([LonelyPrincess](https://github.com/LonelyPrincess))
+-   Remove Yarn [\#128](https://github.com/happydream999/react-d3-network/pull/128) ([sasalx](https://github.com/sasalx))
+-   Feature/right clicking [\#124](https://github.com/happydream999/react-d3-network/pull/124) ([ghardin137](https://github.com/ghardin137))
+-   Allow nodes to override strokeColor [\#123](https://github.com/happydream999/react-d3-network/pull/123) ([Andras-Simon](https://github.com/Andras-Simon))
+-   fix: \#119 Add mouseCursor prop to \<Link\> [\#120](https://github.com/happydream999/react-d3-network/pull/120) ([kaungmyatlwin](https://github.com/kaungmyatlwin))
+-   Add onClick handler to the canvas, for use in eg. unselecting nodes [\#113](https://github.com/happydream999/react-d3-network/pull/113) ([smilykoch](https://github.com/smilykoch))
+-   Focus view on a node [\#107](https://github.com/happydream999/react-d3-network/pull/107) ([LonelyPrincess](https://github.com/LonelyPrincess))
 
 ## [2.0.0-rc1](https://github.com/happydream999/react-d3-network/tree/2.0.0-rc1)
 
@@ -44,16 +75,16 @@
 
 **Closed issues:**
 
-*   i want to customise node. is it possible ? [\#90](https://github.com/happydream999/react-d3-network/issues/90)
+-   i want to customise node. is it possible ? [\#90](https://github.com/happydream999/react-d3-network/issues/90)
 
 **Merged pull requests:**
 
-*   Remove snapshoot structures for nodes and links [\#118](https://github.com/happydream999/react-d3-network/pull/118) ([happydream999](https://github.com/happydream999))
-*   Fix/Check for d3 config is updated [\#117](https://github.com/happydream999/react-d3-network/pull/117) ([happydream999](https://github.com/happydream999))
-*   Feature/documentation overall improvements [\#116](https://github.com/happydream999/react-d3-network/pull/116) ([happydream999](https://github.com/happydream999))
-*   Fix/defensive code for curve types [\#115](https://github.com/happydream999/react-d3-network/pull/115) ([happydream999](https://github.com/happydream999))
-*   Fix/graph unnecessary calls to graph forces config [\#114](https://github.com/happydream999/react-d3-network/pull/114) ([happydream999](https://github.com/happydream999))
-*   Customize nodes with JSX views [\#103](https://github.com/happydream999/react-d3-network/pull/103) ([LonelyPrincess](https://github.com/LonelyPrincess))
+-   Remove snapshoot structures for nodes and links [\#118](https://github.com/happydream999/react-d3-network/pull/118) ([happydream999](https://github.com/happydream999))
+-   Fix/Check for d3 config is updated [\#117](https://github.com/happydream999/react-d3-network/pull/117) ([happydream999](https://github.com/happydream999))
+-   Feature/documentation overall improvements [\#116](https://github.com/happydream999/react-d3-network/pull/116) ([happydream999](https://github.com/happydream999))
+-   Fix/defensive code for curve types [\#115](https://github.com/happydream999/react-d3-network/pull/115) ([happydream999](https://github.com/happydream999))
+-   Fix/graph unnecessary calls to graph forces config [\#114](https://github.com/happydream999/react-d3-network/pull/114) ([happydream999](https://github.com/happydream999))
+-   Customize nodes with JSX views [\#103](https://github.com/happydream999/react-d3-network/pull/103) ([LonelyPrincess](https://github.com/LonelyPrincess))
 
 ## [2.0.0-rc0](https://github.com/happydream999/react-d3-network/tree/2.0.0-rc0)
 
@@ -61,23 +92,23 @@
 
 **Implemented enhancements:**
 
-*   Directional links are placed on top of each other [\#89](https://github.com/happydream999/react-d3-network/issues/89)
+-   Directional links are placed on top of each other [\#89](https://github.com/happydream999/react-d3-network/issues/89)
 
 **Fixed bugs:**
 
-*   Error re-rendering Graph when no `config` prop is set [\#81](https://github.com/happydream999/react-d3-network/issues/81)
+-   Error re-rendering Graph when no `config` prop is set [\#81](https://github.com/happydream999/react-d3-network/issues/81)
 
 **Merged pull requests:**
 
-*   Configurable graph force strength and link length [\#104](https://github.com/happydream999/react-d3-network/pull/104) ([LonelyPrincess](https://github.com/LonelyPrincess))
-*   Fix alert message of onClickNode function in README [\#100](https://github.com/happydream999/react-d3-network/pull/100) ([LucienBouletRoblin](https://github.com/LucienBouletRoblin))
-*   Fix/dependencies update [\#95](https://github.com/happydream999/react-d3-network/pull/95) ([happydream999](https://github.com/happydream999))
-*   Feature/bump dependencies [\#92](https://github.com/happydream999/react-d3-network/pull/92) ([happydream999](https://github.com/happydream999))
-*   Feature/bend links [\#91](https://github.com/happydream999/react-d3-network/pull/91) ([happydream999](https://github.com/happydream999))
-*   Small improvement in utils/pick [\#87](https://github.com/happydream999/react-d3-network/pull/87) ([happydream999](https://github.com/happydream999))
-*   fix: Graph fails to render without config prop [\#84](https://github.com/happydream999/react-d3-network/pull/84) ([LonelyPrincess](https://github.com/LonelyPrincess))
-*   Node Collapse [\#83](https://github.com/happydream999/react-d3-network/pull/83) ([svipatov](https://github.com/svipatov))
-*   Added overflow:hidden to container graph area [\#82](https://github.com/happydream999/react-d3-network/pull/82) ([svipatov](https://github.com/svipatov))
+-   Configurable graph force strength and link length [\#104](https://github.com/happydream999/react-d3-network/pull/104) ([LonelyPrincess](https://github.com/LonelyPrincess))
+-   Fix alert message of onClickNode function in README [\#100](https://github.com/happydream999/react-d3-network/pull/100) ([LucienBouletRoblin](https://github.com/LucienBouletRoblin))
+-   Fix/dependencies update [\#95](https://github.com/happydream999/react-d3-network/pull/95) ([happydream999](https://github.com/happydream999))
+-   Feature/bump dependencies [\#92](https://github.com/happydream999/react-d3-network/pull/92) ([happydream999](https://github.com/happydream999))
+-   Feature/bend links [\#91](https://github.com/happydream999/react-d3-network/pull/91) ([happydream999](https://github.com/happydream999))
+-   Small improvement in utils/pick [\#87](https://github.com/happydream999/react-d3-network/pull/87) ([happydream999](https://github.com/happydream999))
+-   fix: Graph fails to render without config prop [\#84](https://github.com/happydream999/react-d3-network/pull/84) ([LonelyPrincess](https://github.com/LonelyPrincess))
+-   Node Collapse [\#83](https://github.com/happydream999/react-d3-network/pull/83) ([svipatov](https://github.com/svipatov))
+-   Added overflow:hidden to container graph area [\#82](https://github.com/happydream999/react-d3-network/pull/82) ([svipatov](https://github.com/svipatov))
 
 ## [1.3.0](https://github.com/happydream999/react-d3-network/tree/1.3.0) (2018-06-25)
 
@@ -87,7 +118,7 @@
 
 **Merged pull requests:**
 
-*   Customize color for a link [\#79](https://github.com/happydream999/react-d3-network/pull/79)
+-   Customize color for a link [\#79](https://github.com/happydream999/react-d3-network/pull/79)
 
 ## [1.2.2](https://github.com/happydream999/react-d3-network/tree/1.2.2) (2018-05-14)
 
@@ -100,21 +131,21 @@ react and d3 versions.
 
 **Fixed bugs:**
 
-*   BUG: NO LINK GETS HIGHLIGHTED WHEN NODE ID IS NON-STIRNG [\#73](https://github.com/happydream999/react-d3-network/issues/73) props to @iamhosseindhv for reporting
+-   BUG: NO LINK GETS HIGHLIGHTED WHEN NODE ID IS NON-STIRNG [\#73](https://github.com/happydream999/react-d3-network/issues/73) props to @iamhosseindhv for reporting
 
 **Closed issues:**
 
-*   can the graph nodes and line not stacked [\#58](https://github.com/happydream999/react-d3-network/issues/58)
-*   custom add node button [\#57](https://github.com/happydream999/react-d3-network/issues/57)
-*   labelProperty not implemented? [\#54](https://github.com/happydream999/react-d3-network/issues/54)
-*   BUG: NO LINK GETS HIGHLIGHTED WHEN NODE ID IS NON-STIRNG [\#73](https://github.com/happydream999/react-d3-network/issues/73)
+-   can the graph nodes and line not stacked [\#58](https://github.com/happydream999/react-d3-network/issues/58)
+-   custom add node button [\#57](https://github.com/happydream999/react-d3-network/issues/57)
+-   labelProperty not implemented? [\#54](https://github.com/happydream999/react-d3-network/issues/54)
+-   BUG: NO LINK GETS HIGHLIGHTED WHEN NODE ID IS NON-STIRNG [\#73](https://github.com/happydream999/react-d3-network/issues/73)
 
 **Merged pull requests:**
 
-*   Fix/mouse over link highlight [\#75](https://github.com/happydream999/react-d3-network/pull/75)
-*   Fix/link highlight id number [\#74](https://github.com/happydream999/react-d3-network/pull/74)
-*   Feature/move to node 8.11.0 [\#72](https://github.com/happydream999/react-d3-network/pull/72)
-*   Refactor/links build [\#69](https://github.com/happydream999/react-d3-network/pull/69)
+-   Fix/mouse over link highlight [\#75](https://github.com/happydream999/react-d3-network/pull/75)
+-   Fix/link highlight id number [\#74](https://github.com/happydream999/react-d3-network/pull/74)
+-   Feature/move to node 8.11.0 [\#72](https://github.com/happydream999/react-d3-network/pull/72)
+-   Refactor/links build [\#69](https://github.com/happydream999/react-d3-network/pull/69)
 
 ## [1.2.1](https://github.com/happydream999/react-d3-network/tree/1.2.1) (2018-04-22)
 
@@ -122,14 +153,14 @@ react and d3 versions.
 
 **Closed issues:**
 
-*   100% Width/Height of parent element [\#63](https://github.com/happydream999/react-d3-network/issues/63)
-*   SVG image for node [\#36](https://github.com/happydream999/react-d3-network/issues/36)
+-   100% Width/Height of parent element [\#63](https://github.com/happydream999/react-d3-network/issues/63)
+-   SVG image for node [\#36](https://github.com/happydream999/react-d3-network/issues/36)
 
 **Merged pull requests:**
 
-*   Move logic from graph component \(highlight updates\) [\#66](https://github.com/happydream999/react-d3-network/pull/66) ([happydream999](https://github.com/happydream999))
-*   Feature/update dependencies [\#65](https://github.com/happydream999/react-d3-network/pull/65) ([happydream999](https://github.com/happydream999))
-*   Add fontColor as a configuration option for node's \<text\> fill property [\#64](https://github.com/happydream999/react-d3-network/pull/64) ([dmmulroy](https://github.com/dmmulroy))
+-   Move logic from graph component \(highlight updates\) [\#66](https://github.com/happydream999/react-d3-network/pull/66) ([happydream999](https://github.com/happydream999))
+-   Feature/update dependencies [\#65](https://github.com/happydream999/react-d3-network/pull/65) ([happydream999](https://github.com/happydream999))
+-   Add fontColor as a configuration option for node's \<text\> fill property [\#64](https://github.com/happydream999/react-d3-network/pull/64) ([dmmulroy](https://github.com/dmmulroy))
 
 ## [1.2.0](https://github.com/happydream999/react-d3-network/tree/1.2.0) (2018-04-01)
 
@@ -137,19 +168,19 @@ react and d3 versions.
 
 **Implemented enhancements:**
 
-*   Graph Rerendering [\#51](https://github.com/happydream999/react-d3-network/issues/51)
+-   Graph Rerendering [\#51](https://github.com/happydream999/react-d3-network/issues/51)
 
 **Fixed bugs:**
 
-*   Graph Rerendering [\#51](https://github.com/happydream999/react-d3-network/issues/51)
+-   Graph Rerendering [\#51](https://github.com/happydream999/react-d3-network/issues/51)
 
 **Merged pull requests:**
 
-*   Improve naming across rd3g codebase [\#62](https://github.com/happydream999/react-d3-network/pull/62) ([happydream999](https://github.com/happydream999))
-*   Feature/update webpack [\#61](https://github.com/happydream999/react-d3-network/pull/61) ([happydream999](https://github.com/happydream999))
-*   Feature/provide svg for nodes [\#60](https://github.com/happydream999/react-d3-network/pull/60) ([happydream999](https://github.com/happydream999))
-*   Fixing a broken link [\#55](https://github.com/happydream999/react-d3-network/pull/55) ([ufo2mstar](https://github.com/ufo2mstar))
-*   Feature/add prettier [\#53](https://github.com/happydream999/react-d3-network/pull/53) ([happydream999](https://github.com/happydream999))
+-   Improve naming across rd3g codebase [\#62](https://github.com/happydream999/react-d3-network/pull/62) ([happydream999](https://github.com/happydream999))
+-   Feature/update webpack [\#61](https://github.com/happydream999/react-d3-network/pull/61) ([happydream999](https://github.com/happydream999))
+-   Feature/provide svg for nodes [\#60](https://github.com/happydream999/react-d3-network/pull/60) ([happydream999](https://github.com/happydream999))
+-   Fixing a broken link [\#55](https://github.com/happydream999/react-d3-network/pull/55) ([ufo2mstar](https://github.com/ufo2mstar))
+-   Feature/add prettier [\#53](https://github.com/happydream999/react-d3-network/pull/53) ([happydream999](https://github.com/happydream999))
 
 ## [1.0.1](https://github.com/happydream999/react-d3-network/tree/1.0.1) (2018-02-18)
 
@@ -157,14 +188,14 @@ react and d3 versions.
 
 **Fixed bugs:**
 
-*   Click one node but another one moves [\#41](https://github.com/happydream999/react-d3-network/issues/41)
+-   Click one node but another one moves [\#41](https://github.com/happydream999/react-d3-network/issues/41)
 
 **Merged pull requests:**
 
-*   Fix/data updates static updates [\#52](https://github.com/happydream999/react-d3-network/pull/52) ([happydream999](https://github.com/happydream999))
-*   Feature/e2e testing [\#50](https://github.com/happydream999/react-d3-network/pull/50) ([happydream999](https://github.com/happydream999))
-*   Refactor/separation of concerns render + logic [\#49](https://github.com/happydream999/react-d3-network/pull/49) ([happydream999](https://github.com/happydream999))
-*   Fix/install [\#45](https://github.com/happydream999/react-d3-network/pull/45) ([happydream999](https://github.com/happydream999))
+-   Fix/data updates static updates [\#52](https://github.com/happydream999/react-d3-network/pull/52) ([happydream999](https://github.com/happydream999))
+-   Feature/e2e testing [\#50](https://github.com/happydream999/react-d3-network/pull/50) ([happydream999](https://github.com/happydream999))
+-   Refactor/separation of concerns render + logic [\#49](https://github.com/happydream999/react-d3-network/pull/49) ([happydream999](https://github.com/happydream999))
+-   Fix/install [\#45](https://github.com/happydream999/react-d3-network/pull/45) ([happydream999](https://github.com/happydream999))
 
 ## [1.0.0](https://github.com/happydream999/react-d3-network/tree/1.0.0) (2017-12-02)
 
@@ -172,15 +203,15 @@ react and d3 versions.
 
 **Closed issues:**
 
-*   How can I get onMouseOverLink event? [\#25](https://github.com/happydream999/react-d3-network/issues/25)
+-   How can I get onMouseOverLink event? [\#25](https://github.com/happydream999/react-d3-network/issues/25)
 
 **Merged pull requests:**
 
-*   Fix/tests coverage [\#44](https://github.com/happydream999/react-d3-network/pull/44) ([happydream999](https://github.com/happydream999))
-*   Fix/on drag node handler [\#42](https://github.com/happydream999/react-d3-network/pull/42) ([happydream999](https://github.com/happydream999))
-*   Feature/on mouse over and out link [\#40](https://github.com/happydream999/react-d3-network/pull/40) ([happydream999](https://github.com/happydream999))
-*   Set proper defaults for Graph component config [\#39](https://github.com/happydream999/react-d3-network/pull/39) ([happydream999](https://github.com/happydream999))
-*   Fix semantics mouse over methods in Graph component [\#38](https://github.com/happydream999/react-d3-network/pull/38) ([happydream999](https://github.com/happydream999))
+-   Fix/tests coverage [\#44](https://github.com/happydream999/react-d3-network/pull/44) ([happydream999](https://github.com/happydream999))
+-   Fix/on drag node handler [\#42](https://github.com/happydream999/react-d3-network/pull/42) ([happydream999](https://github.com/happydream999))
+-   Feature/on mouse over and out link [\#40](https://github.com/happydream999/react-d3-network/pull/40) ([happydream999](https://github.com/happydream999))
+-   Set proper defaults for Graph component config [\#39](https://github.com/happydream999/react-d3-network/pull/39) ([happydream999](https://github.com/happydream999))
+-   Fix semantics mouse over methods in Graph component [\#38](https://github.com/happydream999/react-d3-network/pull/38) ([happydream999](https://github.com/happydream999))
 
 ## [0.4.0](https://github.com/happydream999/react-d3-network/tree/0.4.0) (2017-11-11)
 
@@ -188,14 +219,14 @@ react and d3 versions.
 
 **Implemented enhancements:**
 
-*   Node version [\#29](https://github.com/happydream999/react-d3-network/issues/29)
+-   Node version [\#29](https://github.com/happydream999/react-d3-network/issues/29)
 
 **Merged pull requests:**
 
-*   Refactor/improve code structure [\#35](https://github.com/happydream999/react-d3-network/pull/35) ([happydream999](https://github.com/happydream999))
-*   Feature/highlight nodes degree [\#34](https://github.com/happydream999/react-d3-network/pull/34) ([happydream999](https://github.com/happydream999))
-*   Update node engine version in package.json [\#32](https://github.com/happydream999/react-d3-network/pull/32) ([happydream999](https://github.com/happydream999))
-*   Feature/sandbox improvements [\#27](https://github.com/happydream999/react-d3-network/pull/27) ([happydream999](https://github.com/happydream999))
+-   Refactor/improve code structure [\#35](https://github.com/happydream999/react-d3-network/pull/35) ([happydream999](https://github.com/happydream999))
+-   Feature/highlight nodes degree [\#34](https://github.com/happydream999/react-d3-network/pull/34) ([happydream999](https://github.com/happydream999))
+-   Update node engine version in package.json [\#32](https://github.com/happydream999/react-d3-network/pull/32) ([happydream999](https://github.com/happydream999))
+-   Feature/sandbox improvements [\#27](https://github.com/happydream999/react-d3-network/pull/27) ([happydream999](https://github.com/happydream999))
 
 ## [0.3.0](https://github.com/happydream999/react-d3-network/tree/0.3.0) (2017-10-21)
 
@@ -203,19 +234,19 @@ react and d3 versions.
 
 **Implemented enhancements:**
 
-*   Squeezing if "staticGraph": true [\#24](https://github.com/happydream999/react-d3-network/issues/24)
+-   Squeezing if "staticGraph": true [\#24](https://github.com/happydream999/react-d3-network/issues/24)
 
 **Fixed bugs:**
 
-*   Squeezing if "staticGraph": true [\#24](https://github.com/happydream999/react-d3-network/issues/24)
+-   Squeezing if "staticGraph": true [\#24](https://github.com/happydream999/react-d3-network/issues/24)
 
 **Merged pull requests:**
 
-*   Fix/set initial static graph [\#26](https://github.com/happydream999/react-d3-network/pull/26) ([happydream999](https://github.com/happydream999))
-*   Refactor/general improvements [\#22](https://github.com/happydream999/react-d3-network/pull/22) ([happydream999](https://github.com/happydream999))
-*   Fix typo node.stype -\> node.symbolType [\#21](https://github.com/happydream999/react-d3-network/pull/21) ([happydream999](https://github.com/happydream999))
-*   Bump several dependencies to latest. New yarn.lock [\#20](https://github.com/happydream999/react-d3-network/pull/20) ([happydream999](https://github.com/happydream999))
-*   Refactor/documentation revisited [\#19](https://github.com/happydream999/react-d3-network/pull/19) ([happydream999](https://github.com/happydream999))
+-   Fix/set initial static graph [\#26](https://github.com/happydream999/react-d3-network/pull/26) ([happydream999](https://github.com/happydream999))
+-   Refactor/general improvements [\#22](https://github.com/happydream999/react-d3-network/pull/22) ([happydream999](https://github.com/happydream999))
+-   Fix typo node.stype -\> node.symbolType [\#21](https://github.com/happydream999/react-d3-network/pull/21) ([happydream999](https://github.com/happydream999))
+-   Bump several dependencies to latest. New yarn.lock [\#20](https://github.com/happydream999/react-d3-network/pull/20) ([happydream999](https://github.com/happydream999))
+-   Refactor/documentation revisited [\#19](https://github.com/happydream999/react-d3-network/pull/19) ([happydream999](https://github.com/happydream999))
 
 ## [0.2.1](https://github.com/happydream999/react-d3-network/tree/0.2.1) (2017-09-17)
 
@@ -223,8 +254,8 @@ react and d3 versions.
 
 **Merged pull requests:**
 
-*   Fix/remove node link scu methods [\#18](https://github.com/happydream999/react-d3-network/pull/18) ([happydream999](https://github.com/happydream999))
-*   Calc proper value for node strokeWith when applying pan&zoom [\#17](https://github.com/happydream999/react-d3-network/pull/17) ([happydream999](https://github.com/happydream999))
+-   Fix/remove node link scu methods [\#18](https://github.com/happydream999/react-d3-network/pull/18) ([happydream999](https://github.com/happydream999))
+-   Calc proper value for node strokeWith when applying pan&zoom [\#17](https://github.com/happydream999/react-d3-network/pull/17) ([happydream999](https://github.com/happydream999))
 
 ## [0.2.0](https://github.com/happydream999/react-d3-network/tree/0.2.0) (2017-09-16)
 
@@ -232,9 +263,9 @@ react and d3 versions.
 
 **Merged pull requests:**
 
-*   Refactor/d3 tree shaking [\#16](https://github.com/happydream999/react-d3-network/pull/16) ([happydream999](https://github.com/happydream999))
-*   Generate bundle stats with webpack visualizer [\#15](https://github.com/happydream999/react-d3-network/pull/15) ([happydream999](https://github.com/happydream999))
-*   Feature/pan and zoom [\#14](https://github.com/happydream999/react-d3-network/pull/14) ([happydream999](https://github.com/happydream999))
+-   Refactor/d3 tree shaking [\#16](https://github.com/happydream999/react-d3-network/pull/16) ([happydream999](https://github.com/happydream999))
+-   Generate bundle stats with webpack visualizer [\#15](https://github.com/happydream999/react-d3-network/pull/15) ([happydream999](https://github.com/happydream999))
+-   Feature/pan and zoom [\#14](https://github.com/happydream999/react-d3-network/pull/14) ([happydream999](https://github.com/happydream999))
 
 ## [0.1.0](https://github.com/happydream999/react-d3-network/tree/0.1.0) (2017-08-05)
 
@@ -242,14 +273,14 @@ react and d3 versions.
 
 **Implemented enhancements:**
 
-*   Adding nodes? [\#7](https://github.com/happydream999/react-d3-network/issues/7)
+-   Adding nodes? [\#7](https://github.com/happydream999/react-d3-network/issues/7)
 
 **Merged pull requests:**
 
-*   Refactor/sandbox improvements [\#12](https://github.com/happydream999/react-d3-network/pull/12) ([happydream999](https://github.com/happydream999))
-*   Fix/default node symbol [\#11](https://github.com/happydream999/react-d3-network/pull/11) ([happydream999](https://github.com/happydream999))
-*   Fix/not call graph configs inside component did update [\#10](https://github.com/happydream999/react-d3-network/pull/10) ([happydream999](https://github.com/happydream999))
-*   Refactor/update graph data [\#9](https://github.com/happydream999/react-d3-network/pull/9) ([happydream999](https://github.com/happydream999))
+-   Refactor/sandbox improvements [\#12](https://github.com/happydream999/react-d3-network/pull/12) ([happydream999](https://github.com/happydream999))
+-   Fix/default node symbol [\#11](https://github.com/happydream999/react-d3-network/pull/11) ([happydream999](https://github.com/happydream999))
+-   Fix/not call graph configs inside component did update [\#10](https://github.com/happydream999/react-d3-network/pull/10) ([happydream999](https://github.com/happydream999))
+-   Refactor/update graph data [\#9](https://github.com/happydream999/react-d3-network/pull/9) ([happydream999](https://github.com/happydream999))
 
 ## [0.0.2](https://github.com/happydream999/react-d3-network/tree/0.0.2) (2017-04-25)
 
@@ -259,11 +290,11 @@ react and d3 versions.
 
 **Merged pull requests:**
 
-*   Feature/docs [\#6](https://github.com/happydream999/react-d3-network/pull/6) ([happydream999](https://github.com/happydream999))
-*   Feature/test suite [\#5](https://github.com/happydream999/react-d3-network/pull/5) ([happydream999](https://github.com/happydream999))
-*   Feature/sandbox [\#4](https://github.com/happydream999/react-d3-network/pull/4) ([happydream999](https://github.com/happydream999))
-*   Feature/npm dependencies [\#3](https://github.com/happydream999/react-d3-network/pull/3) ([happydream999](https://github.com/happydream999))
-*   Feature/graph component decoupling [\#2](https://github.com/happydream999/react-d3-network/pull/2) ([happydream999](https://github.com/happydream999))
-*   Graph forces [\#1](https://github.com/happydream999/react-d3-network/pull/1) ([happydream999](https://github.com/happydream999))
+-   Feature/docs [\#6](https://github.com/happydream999/react-d3-network/pull/6) ([happydream999](https://github.com/happydream999))
+-   Feature/test suite [\#5](https://github.com/happydream999/react-d3-network/pull/5) ([happydream999](https://github.com/happydream999))
+-   Feature/sandbox [\#4](https://github.com/happydream999/react-d3-network/pull/4) ([happydream999](https://github.com/happydream999))
+-   Feature/npm dependencies [\#3](https://github.com/happydream999/react-d3-network/pull/3) ([happydream999](https://github.com/happydream999))
+-   Feature/graph component decoupling [\#2](https://github.com/happydream999/react-d3-network/pull/2) ([happydream999](https://github.com/happydream999))
+-   Graph forces [\#1](https://github.com/happydream999/react-d3-network/pull/1) ([happydream999](https://github.com/happydream999))
 
 \* _This Change Log was automatically generated by [github_changelog_generator](https://github.com/skywinder/Github-Changelog-Generator)_
