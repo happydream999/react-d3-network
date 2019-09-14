@@ -1,5 +1,15 @@
 # Change Log
 
+## [2.3.0](https://github.com/happydream999/react-d3-network/tree/2.3.0)
+
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/2.2.0...2.3.0)
+
+**Merged pull requests:**
+
+-   Misc refactor improvements [\#231](https://github.com/happydream999/react-d3-network/pull/231) ([happydream999](https://github.com/happydream999))
+-   onNodePositionChange [\#228](https://github.com/happydream999/react-d3-network/pull/228) ([happydream999](https://github.com/happydream999))
+-   Upgrade to babel7 [\#225](https://github.com/happydream999/react-d3-network/pull/225) ([happydream999](https://github.com/happydream999))
+
 ## [2.2.0](https://github.com/happydream999/react-d3-network/tree/2.2.0)
 
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/2.1.0...2.2.0)
