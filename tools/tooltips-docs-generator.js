@@ -1,6 +1,6 @@
 const data = require("./graph-config-jsdoc");
 const TOOLTIPS_MAX_WIDTH = 400;
-const LIVE_DOCS_LINK = "https://goodguydaniel.com/react-d3-network/docs/index.html";
+const LIVE_DOCS_LINK = "https://happydream999.github.io/react-d3-network/docs/index.html";
 
 if (!data || !data.length || !data[0].params) {
     throw new Error("Invalid JSON provided from jsdoc parser");
