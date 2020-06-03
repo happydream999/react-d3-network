@@ -1,6 +1,6 @@
 # react-d3-network &middot; [![Build Status](https://github.com/happydream999/react-d3-network/workflows/react-d3-network/badge.svg)](https://github.com/happydream999/react-d3-network/workflows/react-d3-network/badge.svg)
 
-⚠️ __There has been some changes in the domain where I host the documentation and live examples, please replace the root domain   https://goodguydaniel.com by https://happydream999.github.io/__  ⚠️
+⚠️ __There has been some changes in the domain where I host the documentation and live examples, please use https://happydream999.github.io/react-d3-network/docs instead of the old domain https://goodguydaniel.com/react-d3-network. Sorry for any inconvenient__  ⚠️
 
 [![npm version](https://img.shields.io/npm/v/react-d3-network.svg?style=flat-square)](https://www.npmjs.com/package/react-d3-network) [![npm](https://img.shields.io/npm/dw/react-d3-network.svg?style=flat-square)](https://www.npmjs.com/package/react-d3-network)
 [![npm](https://img.shields.io/npm/dt/react-d3-network.svg?style=flat-square)](https://www.npmjs.com/package/react-d3-network) [![probot enabled](https://img.shields.io/badge/probot:stale-enabled-yellow.svg?longCache=true&style=flat-square)](https://probot.github.io/) [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
