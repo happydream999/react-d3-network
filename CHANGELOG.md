@@ -1,5 +1,35 @@
 # Change Log
 
+## [2.5.0](https://github.com/happydream999/react-d3-network/tree/2.5.0)
+
+[Full Changelog](https://github.com/happydream999/react-d3-network/compare/2.4.1...2.5.0)
+
+**Implemented enhancements:**
+
+-   make node.size accept both height and width [\#336](https://github.com/happydream999/react-d3-network/issues/336)
+
+**Fixed bugs:**
+
+-   Passing an empty data.links array throws a warning [\#323](https://github.com/happydream999/react-d3-network/issues/323)
+-   renderLabel params are not working for single node [\#322](https://github.com/happydream999/react-d3-network/issues/322)
+-   The release version does not contain some fixes [\#314](https://github.com/happydream999/react-d3-network/issues/314)
+
+**Closed issues:**
+
+-   Docs missing collapsible sandbox example [\#337](https://github.com/happydream999/react-d3-network/issues/337)
+-   Multiple Edges between 2 nodes [\#335](https://github.com/happydream999/react-d3-network/issues/335)
+-   Ability to display node labels in different positions relative to the node center [\#299](https://github.com/happydream999/react-d3-network/issues/299)
+
+**Merged pull requests:**
+
+-   Added ability to configure a node's width and height separately [\#342](https://github.com/happydream999/react-d3-network/pull/342) ([terahn](https://github.com/terahn))
+-   Bump websocket-extensions from 0.1.3 to 0.1.4 [\#331](https://github.com/happydream999/react-d3-network/pull/331) ([dependabot[bot]](https://github.com/apps/dependabot))
+-   Misc improvements cleanup from previous PRs [\#327](https://github.com/happydream999/react-d3-network/pull/327) ([happydream999](https://github.com/happydream999))
+-   Add GitHub Actions Workflow for library CI [\#326](https://github.com/happydream999/react-d3-network/pull/326) ([happydream999](https://github.com/happydream999))
+-   Fix/misc documentation sandbox improvements [\#315](https://github.com/happydream999/react-d3-network/pull/315) ([happydream999](https://github.com/happydream999))
+-   Feature/initial zoom [\#289](https://github.com/happydream999/react-d3-network/pull/289) ([Morta1](https://github.com/Morta1))
+-   Reorganizing the computation of arrows and links for circle nodes [\#271](https://github.com/happydream999/react-d3-network/pull/271) ([antoninklopp](https://github.com/antoninklopp))
+
 ## [2.4.1](https://github.com/happydream999/react-d3-network/tree/2.4.1)
 
 [Full Changelog](https://github.com/happydream999/react-d3-network/compare/2.3.0...2.4.1)
